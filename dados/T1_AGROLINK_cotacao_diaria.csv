@@ -635,13 +635,17 @@ data_preco,cultura,produto,praca,uf,preco_rs,variacao_pct,frequencia,cod_agrolin
 2026-12-18,bovinos,Boi Gordo 15Kg,Cocos,BA,388.0,-0.8,Diário,11,ba,2026-12-18
 2026-12-18,bovinos,Boi Gordo 15Kg,Maceió,AL,384.0,1.3,Diário,11,al,2026-12-18
 2026-12-18,bovinos,Boi Gordo 15Kg,Rio Branco,AC,358.0,0.6,Diário,11,ac,2026-12-18
+2026-12-18,frango,Frango 1Kg,Cascavel,PR,4.88,-1.8,Diário,1762,pr,2026-12-18
 2026-12-18,frango,Frango 1Kg,Caçador,SC,5.6,1.1,Diário,1762,sc,2026-12-18
 2026-12-18,frango,Frango 1Kg,Chapecó,SC,4.38,1.6,Diário,1762,sc,2026-12-18
+2026-12-18,frango,Frango 1Kg,Criciúma,SC,5.09,0.8,Diário,1762,sc,2026-12-18
 2026-12-18,frango,Frango 1Kg,Feira de Santana,BA,5.3,-11.7,Diário,1762,ba,2026-12-18
 2026-12-18,frango,Frango 1Kg,Goiânia,GO,5.03,-0.6,Diário,1762,go,2026-12-18
+2026-12-18,frango,Frango 1Kg,Jacarezinho,PR,5.24,1.0,Diário,1762,pr,2026-12-18
 2026-12-18,frango,Frango 1Kg,Joaçaba,SC,5.49,2.0,Diário,1762,sc,2026-12-18
 2026-12-18,frango,Frango 1Kg,São Miguel do Oeste,SC,4.24,2.9,Diário,1762,sc,2026-12-18
 2026-12-18,frango,Frango 1Kg,São Paulo,SP,8.21,0.4,Diário,1762,sp,2026-12-18
+2026-12-18,frango,Frango 1Kg,Umuarama,PR,4.97,0.2,Diário,1762,pr,2026-12-18
 2026-12-18,milho,Milho 50Kg,Cariacica,ES,100.0,-7.4,Diário,2233,es,2026-12-18
 2026-12-18,milho,Milho Seco Sc 60Kg,Adustina,BA,73.0,-1.4,Diário,1090,ba,2026-12-18
 2026-12-18,milho,Milho Seco Sc 60Kg,Angical,BA,59.83,-0.6,Diário,1090,ba,2026-12-18
